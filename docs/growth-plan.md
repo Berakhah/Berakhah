@@ -34,9 +34,9 @@ maintainer assigns the issue.
 
 ## 3. Write-ups (published 9 Nov 2026)
 
-1. [0 of 302: what a full census of the MCP Registry says about the 2026-07-28 revision](https://berakhah.github.io/writing/mcp-registry-census.html). The method, the Wilson interval, why zero isn't "none", and the 18 SDK-2.x packages that could move the share to about 6%.
-2. [Twelve ways an AI-built Supabase + Stripe store leaks customer data, each with a proof you can rerun](https://berakhah.github.io/writing/shopfast-twelve-leaks.html). The ShopFast findings, grouped by root cause.
-3. [I deleted a census tier I'd already built: scope files versus random sampling](https://berakhah.github.io/writing/scope-files-vs-random-sampling.html). Why the live-discover stratum couldn't satisfy the never-probe-without-authorisation rule.
+1. "0 of 302: what a full census of the MCP Registry says about the 2026-07-28 revision". The method, the Wilson interval, why zero isn't "none", and the 18 SDK-2.x packages that could move the share to about 6%.
+2. "Twelve ways an AI-built Supabase + Stripe store leaks customer data, each with a proof you can rerun". The ShopFast findings, grouped by root cause.
+3. "I deleted a census tier I'd already built: scope files versus random sampling". Why the live-discover stratum couldn't satisfy the never-probe-without-authorisation rule.
 
 ## 4. Measures, tracked monthly
 
