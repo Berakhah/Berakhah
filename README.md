@@ -1,25 +1,26 @@
 ## Bereket Tilahun
 
-**Security engineer for AI-built apps.** I audit Supabase row-level security in apps made with Lovable, Bolt, Cursor and Next.js, I test MCP servers and tool-using agents, and I write Python that fails closed. Based in Addis Ababa.
+**AI agent and LLM backend engineer.** I build Python backends for AI agents and LLM apps. LLM means a large language model, like ChatGPT. I also make sure the AI only does what it is allowed to do. Based in Addis Ababa, Ethiopia.
 
-### Flagship work
+### Main projects
 
-| Project | What it is | One proof point |
+| Project | What it is | Proof |
 |---|---|---|
-| [**agent-perimeter**](https://github.com/Berakhah/agent-perimeter) | Security scanner for MCP servers and agents: SARIF output, a GitHub Action, and `uv tool install agent-perimeter-scan` | Passive census of the whole official MCP Registry (31,953 entries, 14 Sep 2026); every published figure is reproducible from `records.csv` |
-| [**shopfast-demo**](https://github.com/Berakhah/shopfast-demo) | Intentionally vulnerable Next.js + Supabase + Stripe store, with a sample audit report | 12 planted flaws (3 Critical, 6 High, 3 Medium); CI reproduces 10 of them on every push |
-| [**ground-truth**](https://github.com/Berakhah/ground-truth) | Eval harness for LLM field extraction on invoices and pay applications | Headline numbers are recomputed from published per-item verdicts by a stdlib-only script. No real provider results yet; the README says so |
+| [**agent-perimeter**](https://github.com/Berakhah/agent-perimeter) | A scanner for MCP servers and AI agents. It runs from the command line, as an API, or as a GitHub Action. | 34 checks in 8 groups. 944 Python tests. It scanned all 31,953 entries in the official MCP Registry (14 Sep 2026). |
+| [**ground-truth**](https://github.com/Berakhah/ground-truth) | Tests how well AI models read invoices and pay applications. Every score has an error range. | 300 test items, and 682 Python tests. One script rebuilds every score. No real model results yet. The README says so. |
+| [**ledger-sense**](https://github.com/Berakhah/ledger-sense) | Reads PDF invoices and checks the math. If bank details change, it stops until a person confirms. | 11 rules, and 921 Python tests. Tested on made-up invoices only. Not ready for real accounting yet. |
+| [**selector-drift**](https://github.com/Berakhah/selector-drift) | Gets data from websites that have no API. When a page changes, it does not guess. | 7 checks run before any data is saved. 1,438 Python tests. Still in progress. |
 
 ### Hire me for
 
-1. **Supabase RLS and storage audit:** can one customer read another customer's rows, files or Realtime messages? See ShopFast SF-02, SF-09, SF-10 and SF-11.
-2. **Payments trust audit:** leaked service-role or Stripe keys, unverified webhooks, prices taken from the browser. See ShopFast SF-01, SF-03, SF-05 and SF-06.
-3. **AI feature and agent audit:** chat endpoints without limits, and tools that act on a model-supplied id instead of the signed-in user. See ShopFast SF-08 and SF-12, and agent-perimeter for MCP servers.
+1. **Tests for your LLM feature:** a test set from your real examples. The tests run on every change. If quality drops, the change does not go live.
+2. **MCP servers:** let Claude, ChatGPT or your own agent use your API or database. Tools are read-only by default, and every call is logged.
+3. **Document readers:** invoices, PDFs and forms. If the AI is not sure about a field, a person checks it.
 
-Every finding comes with a reproduction and the code fix, like the [ShopFast sample report](https://github.com/Berakhah/shopfast-demo#how-id-audit-your-app). Book through [Upwork](https://www.upwork.com/freelancers/~01645da719eb4829ed).
+Book through [Upwork](https://www.upwork.com/freelancers/~01645da719eb4829ed).
 
 ### How I work with AI agents
 
-Most commits in my 2026 repos come from [@Berakhah-sys](https://github.com/Berakhah-sys), the second account my AI coding agents commit through. I design the systems, write the specifications with Claude Code, set the evaluation criteria, and review and test the changes; Claude Code generates a substantial part of the code under my direction. From 9 Nov 2026 the convention is that those commits also carry a `Co-authored-by` trailer for this account ([how and why](docs/commit-identity.md)). Each repo's README says how it was built and what isn't finished.
+Most commits in my 2026 repos come from [@Berakhah-sys](https://github.com/Berakhah-sys). That is the second account my AI coding agents use. I design the systems, write the plans with Claude Code, and set the test rules. I review and test every change. Claude Code writes a large part of the code under my direction. Since 9 Nov 2026, those commits also carry a `Co-authored-by` line for this account ([how and why](docs/commit-identity.md)). Each repo's README says how it was built and what is not finished.
 
 [Upwork](https://www.upwork.com/freelancers/~01645da719eb4829ed) · [LinkedIn](https://www.linkedin.com/in/berekettilahun)
