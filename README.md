@@ -6,6 +6,7 @@
 
 | Project | What it is | Proof |
 |---|---|---|
+| [**rls-proof-rag**](https://github.com/Berakhah/rls-proof-rag) | A multi-tenant RAG app on pgvector (hybrid search, cited answers), and a CI test that proves one customer can't retrieve another customer's documents. It decides from the rows that come back, not from what the model says. | Caught all 10 planted RLS flaws. 0 leaks in 3,000 probes on the fixed app. Runs on plain Postgres with a Supabase auth shim, not a live Supabase stack yet. |
 | [**agent-perimeter**](https://github.com/Berakhah/agent-perimeter) | A scanner for MCP servers and AI agents. It runs from the command line, as an API, or as a GitHub Action. | 34 checks in 8 groups. 944 Python tests. On 14 Sep 2026 it ran a passive census of all 31,953 entries in the official MCP Registry, and I analysed a sample of 377 in depth. |
 | [**shopfast-demo**](https://github.com/Berakhah/shopfast-demo) | A demo security audit of an AI-built Supabase + Stripe store. | 12 planted flaws (3 Critical, 6 High, 3 Medium), each proven live. 10 proofs run in CI. A demo, not client work. |
 | [**ground-truth**](https://github.com/Berakhah/ground-truth) | Tests how well AI models read invoices and pay applications. Every score has an error range. | 300 test items, and 682 Python tests. One script rebuilds every score. No real model results yet. The README says so. |
@@ -14,7 +15,7 @@
 
 ### Hire me for
 
-1. **AI chatbots that answer from your documents (RAG).** Each answer shows its source.
+1. **AI chatbots that answer from your documents (RAG).** Each answer shows its source, and each user only gets answers from documents they may read ([how I test that](https://github.com/Berakhah/rls-proof-rag)).
 2. **AI agents and MCP servers:** let Claude, ChatGPT or your own agent use your API or database. Tools are read-only by default, and the agent asks before any risky step. Every call is logged.
 3. **Security reviews for AI-built apps:** Supabase, Next.js and Stripe apps, AI agents and MCP servers. You get a written report. Each problem has its risk level, proof and fix.
 4. **Tests for your LLM feature:** a test set from your real examples. The tests run on every change. If quality drops, the change does not go live.
