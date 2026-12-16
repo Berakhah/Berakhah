@@ -26,4 +26,4 @@ Book through [Upwork](https://www.upwork.com/freelancers/~01645da719eb4829ed).
 
 Most commits in my 2026 repos come from [@Berakhah-sys](https://github.com/Berakhah-sys). That is the second account my AI coding agents use. I design the systems, write the plans with Claude Code, and set the test rules. I review and test every change. Claude Code writes a large part of the code under my direction. Since 9 Nov 2026, those commits also carry a `Co-authored-by` line for this account ([how and why](docs/commit-identity.md)). Each repo's README says how it was built and what is not finished.
 
-[Portfolio](https://berakhah.github.io) · [Résumé](https://berakhah.github.io/resume.html) · [Upwork](https://www.upwork.com/freelancers/~01645da719eb4829ed) · [LinkedIn](https://www.linkedin.com/in/berekettilahun)
+[Upwork](https://www.upwork.com/freelancers/~01645da719eb4829ed)
